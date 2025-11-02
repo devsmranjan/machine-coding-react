@@ -8,7 +8,7 @@ function getRandomBool(n: number) {
     return Math.floor(Math.random() * threshold) % n === 0;
 }
 
-export function getSuggestions(text: string) {
+export function getSuggestions(text: string): Promise<string[]> {
     var pre = 'pre';
     var post = 'post';
     var results: string[] = [];
@@ -25,6 +25,7 @@ export function getSuggestions(text: string) {
     if (getRandomBool(2)) {
         results.push(pre + text + post);
     }
+
     return new Promise((resolve, reject) => {
         const randomTimeout = Math.random() * LATENCY;
         setTimeout(() => {
