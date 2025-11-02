@@ -1,0 +1,31 @@
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.autosuggestion {
+    width: 400px;
+}
+
+.search {
+    width: 100%;
+    height: 38px;
+}
+
+.suggestion__list {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.suggestion__list__item {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0px 12px 0px;
+    cursor: pointer;
+}
+
+.suggestion__list__item:last-child {
+    border-bottom: none;
+}
